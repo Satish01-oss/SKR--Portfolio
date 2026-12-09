@@ -1,0 +1,9 @@
+{
+  "name": "portfolio-2",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Local editable copy of d-a-d.gr",
+  "scripts": {
+    "start": "node server.cjs"
+  }
+}
